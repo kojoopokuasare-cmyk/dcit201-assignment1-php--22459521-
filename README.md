@@ -153,3 +153,6 @@ Empty export: There are no rows to export.
 - **Interface (`Exportable`)**: a contract that says what an exporter can do. `saveReport()` depends only on this.
 - **Abstract class (`ReportExporter`)**: holds the shared data and steps, and leaves the formatting to subclasses. It cannot be instantiated.
 - **Trait (`Timestampable`)**: a reusable method, `stamp()`, that can be added to any class without inheritance.
+
+
+  *I used AI tools to review the code to make sure it has no issues.*
